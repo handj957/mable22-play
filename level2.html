@@ -2,12 +2,12 @@
 <link rel="manifest" href="./manifest.webmanifest?v=1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="브르마블">
+<meta name="apple-mobile-web-app-title" content="mable22">
 <meta name="theme-color" content="#6040bd">
 
 <script id="roerr">window.addEventListener("error",function(e){if(/ResizeObserver loop/.test(e.message||"")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="22세기 브르마블"><meta name="theme-color" content="#1b2340">
-<script src="./i18n.js?v=12" data-dict="./i18n/level2.en.js?v=2,./i18n/common.en.js?v=8"></script>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="mable22"><meta name="theme-color" content="#1b2340">
+<script src="./i18n.js?v=12" data-dict="./i18n/level2.en.js?v=3,./i18n/common.en.js?v=8"></script>
 <script id="fsjs">/* 터치 기기(패드): 첫 터치(게임 시작) 때 전체화면으로 — 탭·주소창을 숨겨 게임 화면을 꽉 채움 */
 (function(){try{
 var de=document.documentElement,rq=de.requestFullscreen||de.webkitRequestFullscreen;
@@ -1424,7 +1424,7 @@ let SETUP={seats:[{name:'나',human:true},{name:'한솔',human:false},{name:'다
 let SU_TIMER=null;
 function miniBoard(){
   const cells=CELLS.map(c=>{const [r,col]=pos2gridP(c.i);return `<i id="mb${c.i}" class="${c.t==='corner'?'c':''}" style="grid-column:${r};grid-row:${col};--mc:${c.t==='prop'?PROV[c.pv].c:'color-mix(in srgb,var(--hero-ink) 22%,var(--hero))'}"></i>`;}).join('');
-  return `<div class="mini" aria-hidden="true">${cells}<div class="core"><div class="eyebrow">22세기 브르마블 · LEVEL 2</div><h1>네오 아틀라스 시티 건설</h1><div class="tag"><b>도시정책</b> (도시경영·이해관계자 관리) — 땅과 기업을 키우되, 민심을 잃으면 끝입니다.</div></div></div>`;
+  return `<div class="mini" aria-hidden="true">${cells}<div class="core"><div class="eyebrow">mable22 · LEVEL 2</div><h1>네오 아틀라스 시티 건설</h1><div class="tag"><b>도시정책</b> (도시경영·이해관계자 관리) — 땅과 기업을 키우되, 민심을 잃으면 끝입니다.</div></div></div>`;
 }
 function showSetup(){
   const el=$('#setup');el.hidden=false;const saved=loadSaved();

@@ -1,4 +1,4 @@
-/* 22세기 브르마블 · 도입부 공통 스킨 (게임 로직은 건드리지 않고 장면 배너·배경만 얹습니다)
+/* mable22 · 도입부 공통 스킨 (게임 로직은 건드리지 않고 장면 배너·배경만 얹습니다)
    규칙: zoom 금지 · 소수 fr 금지 · JS 글자 줄임 금지 */
 .skin-banner{--ac:#ffcf5c;position:relative;border-radius:16px;overflow:hidden;color:#fff;margin:0 0 12px;min-width:0;
   background:var(--sk-scene) 50% 55%/cover no-repeat,#0b1020;box-shadow:0 8px 24px rgba(0,0,0,.28);text-align:left}

@@ -1,4 +1,4 @@
-/* 22세기 브르마블 · 온라인 방 서버 (Cloudflare Workers + Durable Objects)
+/* mable22 · 온라인 방 서버 (Cloudflare Workers + Durable Objects)
  *   GET  https://<worker 주소>/match?lv=level1[&skip=ABCD]   → {code}  빠른 매칭: 지금 사람을 모으는 방 코드
  *   wss://<worker 주소>/room/ABCD?role=host|guest&name=..&tok=..&lv=level1[&pub=1]
  *   방 코드 1개 = Durable Object(Room) 1개, 게임(레벨)마다 대기열 1개 = Durable Object(Matchmaker) 1개
