@@ -1,4 +1,4 @@
-/* 22세기 브르마블 · 도입부 공통 스킨 — 페이지 이름으로 레벨을 알아내 장면 배너를 끼워 넣습니다. 로직은 건드리지 않습니다. */
+/* mable22 · 도입부 공통 스킨 — 페이지 이름으로 레벨을 알아내 장면 배너를 끼워 넣습니다. 로직은 건드리지 않습니다. */
 (function () {
   'use strict';
   var file = (location.pathname.split('/').pop() || '').replace('.html', '');
@@ -32,7 +32,7 @@
           var h2 = p.querySelector('h2'); if (!h2) return;
           var sp = h2.querySelector('span'), sub = sp ? sp.textContent.trim() : '';
           var title = h2.childNodes[0] ? h2.childNodes[0].textContent.replace(/^[^\wㄱ-힣]+/, '').trim() : h2.textContent.trim();
-          var b = banner('22세기 브르마블 · ' + (beg ? 'Beginning' : 'Level 1'), title, sub);
+          var b = banner('mable22 · ' + (beg ? 'Beginning' : 'Level 1'), title, sub);
           h2.classList.add('skin-hide'); p.insertBefore(b, p.firstChild);
         }
       } else if (lv === 'l3' || lv === 'l4') {
@@ -47,7 +47,7 @@
         var s = document.getElementById('setup');
         if (s && !s.querySelector('.skin-card')) {
           var h1 = s.querySelector('h1'), small = h1 && h1.querySelector('small'), sb = s.querySelector('.sub');
-          var title5 = h1 ? h1.childNodes[0].textContent.trim() : 'BLUEMARBLE TACTICS';
+          var title5 = h1 ? h1.childNodes[0].textContent.trim() : 'MABLE22 TACTICS';
           var card = document.createElement('div'); card.className = 'skin-card';
           card.appendChild(banner(small ? small.textContent.trim() : 'LEVEL 5', title5, sb ? sb.innerHTML.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : ''));
           ['#pcfg', '#cmdinfo', '.btns'].forEach(function (q) { var e = s.querySelector(q); if (e) card.appendChild(e); });
