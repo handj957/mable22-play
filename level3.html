@@ -10,7 +10,7 @@
 <script src="dual-dice.js?v=1"></script>
 <script id="roerr">window.addEventListener("error",function(e){if(/ResizeObserver loop/.test(e.message||"")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="네오 아틀라스 국가 정책"><meta name="theme-color" content="#1b2340">
-<script src="./i18n.js?v=12" data-dict="./i18n/level3.en.js?v=12,./i18n/common.en.js?v=8"></script>
+<script src="./i18n.js?v=12" data-dict="./i18n/level3.en.js?v=13,./i18n/common.en.js?v=8"></script>
 <script id="fsjs">/* 터치 기기(패드): 첫 터치(게임 시작) 때 전체화면으로 — 탭·주소창을 숨겨 게임 화면을 꽉 채움 */
 (function(){try{
 var de=document.documentElement,rq=de.requestFullscreen||de.webkitRequestFullscreen;
@@ -1064,7 +1064,7 @@ html{height:100%}
     <div class="card"><h2>원자재·거시경제 <span>매 라운드 갱신</span></h2><div class="grid3" id="mktTiles"></div></div>
     <div class="two">
       <div class="card"><h2>6대 분야 원인 → 결과 경로</h2><div class="flow" id="flow"></div></div>
-      <div class="card"><h2>게임 내 영향 계수 <span>13×13 · 설계값</span></h2>
+      <div class="card"><h2>게임 내 영향 계수 <span>14×14 · 설계값</span></h2>
         <div class="scroll"><table class="hm" id="heat"></table></div>
         <p style="color:var(--muted);font-size:12.5px;margin:8px 0 0">이 표는 게임이 쓰는 설계값입니다(현실 통계가 아닙니다). 주황은 같은 방향, 청록은 반대 방향. 원자재 간 계수는 충격 전파에 그대로 쓰입니다.</p>
       </div>
@@ -2283,7 +2283,7 @@ function renderMarket(){
    R([['개척 투자','re'],['개척 지수↑','res'],['개척지 통행료↑','re'],['철강 공급↑','res']],'우주·바다')+
    R([['세금','pol'],['세수↑','eco'],['지지율·생산성↓','pol']],'세금')+
    R([['팬데믹','ev'],['국경 봉쇄','dip'],['관광 ×0.3','res'],['디지털 수요↑','res'],['혼란↑','pol']],'전염병');
-  const lab=['석유','가스','식량','철강','반도체','AI','금','희토류','안정','인플레','금리','부동산','크립토'];
+  const lab=['석유','가스','식량','철강','반도체','AI','금','희토류',...COM.slice(8).map(k=>TAG[k]),'안정','인플레','금리','부동산','크립토'];
   const M=COM.map((_,i)=>[...C[i],SC[i],INF[i],RATE[i],REC[i],CXC[i]]);M.push([...SC,1,-.3,-.1,.4,-.2]);M.push([...INF,-.3,1,.7,.3,.2]);M.push([...RATE,-.1,.7,1,-.6,-.6]);M.push([...REC,.4,.3,-.6,1,.1]);M.push([...CXC,-.2,.2,-.6,.1,1]);
   $('#heat').innerHTML='<tr><th></th>'+lab.map(l=>`<th>${l}</th>`).join('')+'</tr>'+M.map((row,i)=>`<tr><th style="text-align:right">${lab[i]}</th>`+row.map(v=>{const a=Math.abs(v),bg=v>0?`rgba(242,179,91,${.08+a*.7})`:v<0?`rgba(113,210,223,${.08+a*.7})`:'var(--panel2)';return`<td style="background:${bg};color:${a>.55?'#0c1120':'var(--fg)'}">${v.toFixed(1)}</td>`}).join('')+'</tr>').join('');
   $('#simBtns').innerHTML=SIMS.map(s=>`<button data-sim="${s.k}" aria-pressed="${s.k===simKey}">${s.n}</button>`).join('');
